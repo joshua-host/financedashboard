@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-12-18T16:51:51.054280+00:00",
-  "text": "In den nächsten 14 Tagen steht keine Fed-Zinsentscheidung an. Der aktuelle Leitzins liegt bei 4.14 Prozent. Keine Earnings-Termine in den nächsten 7 Tagen bei deinen beobachteten Aktien. Deine bestehenden Positionen: ServiceNow: Kursdaten nicht verfügbar. Oracle: Kursdaten nicht verfügbar. Nvidia: 138.40 Dollar, plus 0.5 Prozent heute. AppLovin: Kursdaten nicht verfügbar. Deine Watchlist mit Kurszielen: Astera Labs: Kursdaten nicht verfügbar. Micron Technology: Kursdaten nicht verfügbar. Microsoft: aktuell 450.17 Dollar, noch kein Kursziel hinterlegt. Meta Platforms: aktuell 712.60 Dollar, noch kein Kursziel hinterlegt. Alphabet: aktuell 281.91 Dollar, noch kein Kursziel hinterlegt.",
+  "generated_at": "2026-12-19T00:03:36.390291+00:00",
+  "text": "In den nächsten 14 Tagen steht keine Fed-Zinsentscheidung an. Der aktuelle Leitzins liegt bei 4.14 Prozent. Keine Earnings-Termine in den nächsten 7 Tagen bei deinen beobachteten Aktien. Deine bestehenden Positionen: ServiceNow: Kursdaten nicht verfügbar. Oracle: Kursdaten nicht verfügbar. Nvidia: 141.22 Dollar, plus 2.5 Prozent heute. AppLovin: Kursdaten nicht verfügbar. Deine Watchlist mit Kurszielen: Astera Labs: Kursdaten nicht verfügbar. Micron Technology: Kursdaten nicht verfügbar. Microsoft: aktuell 452.15 Dollar, noch kein Kursziel hinterlegt. Meta Platforms: aktuell 712.46 Dollar, noch kein Kursziel hinterlegt. Alphabet: aktuell 282.49 Dollar, noch kein Kursziel hinterlegt.",
   "lines": [
     "In den nächsten 14 Tagen steht keine Fed-Zinsentscheidung an. Der aktuelle Leitzins liegt bei 4.14 Prozent.",
     "Keine Earnings-Termine in den nächsten 7 Tagen bei deinen beobachteten Aktien.",
     "Deine bestehenden Positionen:",
     "ServiceNow: Kursdaten nicht verfügbar.",
     "Oracle: Kursdaten nicht verfügbar.",
-    "Nvidia: 138.40 Dollar, plus 0.5 Prozent heute.",
+    "Nvidia: 141.22 Dollar, plus 2.5 Prozent heute.",
     "AppLovin: Kursdaten nicht verfügbar.",
     "Deine Watchlist mit Kurszielen:",
     "Astera Labs: Kursdaten nicht verfügbar.",
     "Micron Technology: Kursdaten nicht verfügbar.",
-    "Microsoft: aktuell 450.17 Dollar, noch kein Kursziel hinterlegt.",
-    "Meta Platforms: aktuell 712.60 Dollar, noch kein Kursziel hinterlegt.",
-    "Alphabet: aktuell 281.91 Dollar, noch kein Kursziel hinterlegt."
+    "Microsoft: aktuell 452.15 Dollar, noch kein Kursziel hinterlegt.",
+    "Meta Platforms: aktuell 712.46 Dollar, noch kein Kursziel hinterlegt.",
+    "Alphabet: aktuell 282.49 Dollar, noch kein Kursziel hinterlegt."
   ],
   "errors": [
-    "Earnings-Kalender-Abfrage fehlgeschlagen: 502 Server Error: Bad Gateway for url: https://financialmodelingprep.com/stable/earnings-calendar?from=2026-12-18&to=2026-12-25&apikey=6LkidA9ADNYw7pD8EhZQMjh818RlOa6a",
     "NOW: Kursabfrage fehlgeschlagen: 402 Client Error: Payment Required for url: https://financialmodelingprep.com/stable/quote?symbol=NOW&apikey=6LkidA9ADNYw7pD8EhZQMjh818RlOa6a",
     "ORCL: Kursabfrage fehlgeschlagen: 402 Client Error: Payment Required for url: https://financialmodelingprep.com/stable/quote?symbol=ORCL&apikey=6LkidA9ADNYw7pD8EhZQMjh818RlOa6a",
     "APP: Kursabfrage fehlgeschlagen: 402 Client Error: Payment Required for url: https://financialmodelingprep.com/stable/quote?symbol=APP&apikey=6LkidA9ADNYw7pD8EhZQMjh818RlOa6a",
